@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shadow Document"
+  short_description: "主动维护项目思想与设计哲学镜像记忆"
+  default_prompt: "Use $shadow-document to check the matching .shadow note before changing important core, store, domain, interface, or boundary files, then update it only if the underlying design intent changed."
